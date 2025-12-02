@@ -1,0 +1,43 @@
+slam_toolbox:
+  ros__parameters:
+    # Basic operation
+    mode: "mapping"                # run in mapping mode
+    map_frame: "map"
+    odom_frame: "odom"
+    base_frame: "base_link"
+    scan_topic: "/scan"
+
+    # Enable scan-matching (important when no odom or to improve alignment)
+    use_scan_matching: true
+
+    # Subscriber / queue tuning (increase to avoid "queue full" drops)
+    scan_subscriber_queue_size: 1000
+    # internal message filter queue for TF matching (increase if TF delays)
+    message_filter_queue_size: 5000
+
+    # Timing / tolerances
+    transform_tolerance: 2.0      # seconds — allow TF a little slack
+    map_update_interval: 1.0      # seconds between writes to the occupancy grid (lower = more frequent updates)
+    max_laser_range: 16.0
+    min_laser_range: 0.01
+
+    # Map resolution and scan matcher settings
+    resolution: 0.1              # 5cm grid cells (change to 0.02 for finer maps; 0.1 for coarse)
+    sigma: 0.05
+    kernel_size: 1
+    max_laser_tries: 5
+
+    # Loop closure & localization settings (mapping mode still uses these)
+    scan_matcher_search_window: 0.2
+    use_global_localization: false
+    use_loop_closure: true
+    loop_closure_threshold: 0.55
+    loop_closure_min_score: 0.65
+
+    # Performance controls
+    max_range: 12.0
+    min_range: 0.1
+
+    # Logging / misc
+    use_sim_time: true
+

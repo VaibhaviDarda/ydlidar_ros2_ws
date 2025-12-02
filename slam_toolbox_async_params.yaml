@@ -1,0 +1,38 @@
+slam_toolbox:
+  ros__parameters:
+  
+  
+    # Plugin params
+    solver_plugin: solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: LEVENBERG_MARQUARDT
+    ceres_dogleg_type: TRADITIONAL_DOGLEG
+    ceres_loss_function: None
+    
+    
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_link
+    scan_topic: /scan
+    use_map_saver: true
+    mode: mapping #localization
+
+    use_scan_matching: true
+
+    # Increase subscriber & message filter queues to avoid drops
+    scan_subscriber_queue_size: 200
+    message_filter_queue_size: 1000
+
+    # Give TF more time (if TF arrives slightly late)
+    transform_tolerance: 2.0
+
+    # Lower CPU load / coarser map (you already set to 0.1 — keep that)
+    resolution: 0.10
+    map_update_interval: 1.0
+
+    # other sensible values
+    max_laser_range: 12.0
+    min_laser_range: 0.1
+    use_sim_time: true 
+

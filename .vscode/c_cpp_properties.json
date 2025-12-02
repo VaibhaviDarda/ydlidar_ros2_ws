@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/sr01/xarm_ws/install/xarm_planner/include/**",
+        "/home/sr01/xarm_ws/install/xarm_gazebo/include/**",
+        "/home/sr01/xarm_ws/install/xarm_controller/include/**",
+        "/home/sr01/xarm_ws/install/xarm_api/include/**",
+        "/home/sr01/xarm_ws/install/xarm_msgs/include/**",
+        "/home/sr01/xarm_ws/install/srdfdom/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_slam/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_odom/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_util/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_sync/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_rviz_plugins/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_conversions/include/**",
+        "/home/sr01/xarm_ws/install/rtabmap_msgs/include/**",
+        "/home/sr01/xarm_ws/install/rosparam_shortcuts/include/**",
+        "/home/sr01/xarm_ws/install/realsense_gazebo_plugin/include/**",
+        "/home/sr01/xarm_ws/install/easy_handeye2_msgs/include/**",
+        "/home/sr01/xarm_ws/install/aruco_ros/include/**",
+        "/home/sr01/xarm_ws/install/aruco_msgs/include/**",
+        "/home/sr01/xarm_ws/install/aruco/include/**",
+        "/opt/ros/humble/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
